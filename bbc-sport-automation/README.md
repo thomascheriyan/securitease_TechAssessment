@@ -20,7 +20,7 @@ This project demonstrates BDD-style front-end automation for BBC Sport using Typ
 
 ### Installation
 ```bash
-git clone https://github.com/<your-username>/bbc-sport-automation.git
+git clone [[https://github.com/<your-username>/bbc-sport-automation.git](https://github.com/thomascheriyan/securitease_TechAssessment.git)](https://github.com/thomascheriyan/securitease_TechAssessment.git)
 cd bbc-sport-automation
 npm install
 
